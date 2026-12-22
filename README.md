@@ -1,5 +1,4 @@
-## Hi there 👋
-
+Hiii i'm akanksha jain as data analytics
 <!--
 **akankshajain-analytics/akankshajain-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
